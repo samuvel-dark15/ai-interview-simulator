@@ -1,0 +1,101 @@
+body {
+  margin: 0;
+  font-family: system-ui;
+  background: #0f172a;
+  color: white;
+}
+
+.interview-container {
+  padding: 20px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.title {
+  color: #22c55e;
+}
+
+.score-box {
+  background: #1e293b;
+  padding: 8px 15px;
+  border-radius: 6px;
+}
+
+.controls {
+  margin-top: 20px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.difficulty-select {
+  padding: 5px;
+}
+
+.start-btn {
+  background: #2563eb;
+  border: none;
+  padding: 6px 14px;
+  color: white;
+  border-radius: 6px;
+}
+
+.main-layout {
+  display: flex;
+  margin-top: 20px;
+}
+
+.question-panel {
+  width: 35%;
+  padding: 15px;
+  border-right: 1px solid #1e293b;
+}
+
+.editor-panel {
+  width: 65%;
+  padding-left: 15px;
+}
+
+.editor-buttons {
+  margin-top: 10px;
+  display: flex;
+  gap: 10px;
+}
+
+.run-btn {
+  background: #22c55e;
+  border: none;
+  padding: 6px 14px;
+  color: white;
+  border-radius: 6px;
+}
+
+.submit-btn {
+  background: #9333ea;
+  border: none;
+  padding: 6px 14px;
+  color: white;
+  border-radius: 6px;
+}
+
+.output-console {
+  background: black;
+  margin-top: 10px;
+  padding: 10px;
+  color: #22c55e;
+}
+
+.results-panel {
+  margin-top: 20px;
+}
+
+.test-case {
+  background: #1e293b;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+}
